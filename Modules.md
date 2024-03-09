@@ -1,0 +1,47 @@
+## gobpmnTypes
+
+This repository contains all the types that are used in the gobpmnModels module. To be able to use gobpmn, this module must be initialised before import.
+
+```bash
+go get github.com/deemount/gobpmnTypes@latest
+```
+
+[Go to  the wiki of gobpmnTypes](https://github.com/deemount/gobpmnTypes/wiki)
+
+## gobpmnModels
+
+gobpmnModels is the centrepiece of this project. It contains (almost) all the elements required to read and write a business process model. This module must be initialised before import.
+
+```bash
+go get github.com/deemount/gobpmnModels@latest
+```
+
+[Go to  the wiki of gobpmnModels](https://github.com/deemount/gobpmnModels/wiki)
+
+## gobpmnCamunda
+
+gobpmnCamunda extends the standard model of gobpmn with the elements provided by Camunda v7. This module is far from finished and is still under construction.
+
+[Go to  the wiki of gobpmnCamunda](https://github.com/deemount/gobpmnCamunda/wiki)
+
+## gobpmnDiagram
+
+gobpmnDiagram is a module that organises the shapes and edges for the process elements. This module is currently decoupled from gobpmnModels and is still under construction.
+
+[Go to  the wiki of gobpmnDiagram](https://github.com/deemount/gobpmnDiagram/wiki)
+
+## gobpmnBuilder
+
+gobpmnBuilder is a tool for creating business process models. In its original version, this module was the gobpmnReflection module. This module is still under construction
+
+[Go to  the wiki of gobpmnBuilder](https://github.com/deemount/gobpmnBuilder/wiki)
+
+## gobpmnReflection
+
+gobpmnReflection is a tool for reflecting a business process model written in Golang in its notation. This module is an experiment. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before the import
+
+```bash
+go get github.com/deemount/gobpmnReflection@latest
+```
+
+[Go to  the wiki of gobpmnReflection](https://github.com/deemount/gobpmnReflection/wiki)
