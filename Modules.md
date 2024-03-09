@@ -38,7 +38,7 @@ gobpmnBuilder is a tool for creating business process models. In its original ve
 
 ## gobpmnReflection
 
-gobpmnReflection is a tool for reflecting a business process model written in Golang in its notation. This module is an experiment. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before the import
+gobpmnReflection is a tool for assigning hashes to an element. This module is an experiment and is dependent on some rule sets that have not yet been documented in detail. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before import.
 
 ```bash
 go get github.com/deemount/gobpmnReflection@latest
