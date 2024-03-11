@@ -50,8 +50,10 @@ gobpmnBuilder is a tool for creating business process models. In its original ve
 gobpmnCounter is a tool for counting elements, shapes and edges in a business process model created in Go. It reads the structs, fields and their types and compares them with predefined words. This module is currently decoupled and must be inserted manually into the gobpmnReflection module.
 
 ```bash
-go get github.com/deemount/gobpmnReflection@latest
+go get github.com/deemount/gobpmnCounter@latest
 ```
+
+[Go to  the wiki of gobpmnCounter](https://github.com/deemount/gobpmnCounter/wiki)
 
 ## gobpmnHash
 
@@ -61,6 +63,8 @@ In order to be able to use it in conjunction with gobpmnReflection, this module 
 ```bash
 go get github.com/deemount/gobpmnHash@latest
 ```
+
+[Go to  the wiki of gobpmnHash](https://github.com/deemount/gobpmnHash/wiki)
 
 ## gobpmnReflection
 
