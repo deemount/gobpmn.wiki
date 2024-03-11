@@ -1,3 +1,12 @@
+## Introduction
+
+gobpmn is distributed in different modules on different repositories. Some of the modules are currently still under construction. The decision in favour of decoupling and distributing was made because otherwise the overall structure in a single repository would have appeared too confusing. The advantage over a single monolith is obvious:
+
+* Better categorisation of the use cases for the respective module
+* Increased reusability of individual methodologies
+* More flexibility in implementation
+* More precise prioritisation in the compilation
+
 ## gobpmnTypes
 
 This repository contains all the types that are used in the gobpmnModels module. To be able to use gobpmn, this module must be initialised before import.
