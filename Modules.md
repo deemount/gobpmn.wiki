@@ -64,7 +64,7 @@ go get github.com/deemount/gobpmnHash@latest
 
 ## gobpmnReflection
 
-gobpmnReflection is a tool for assigning hashes to an element. This module is an experiment and is dependent on some rule sets that have not yet been documented in detail. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before import.
+gobpmnReflection is a tool for reading or better reflect a written business process model structure in Go. The reflected elements are wrapped in maps here, for example to be used in the hash distribution. This module is an **experiment** and is dependent on some rule sets that have not yet been documented in detail. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before import.
 
 ```bash
 go get github.com/deemount/gobpmnReflection@latest
