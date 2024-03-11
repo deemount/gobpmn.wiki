@@ -44,6 +44,15 @@ gobpmnCounter is a tool for counting elements, shapes and edges in a business pr
 go get github.com/deemount/gobpmnReflection@latest
 ```
 
+## gobpmnHash
+
+gobpmnHash is a tool for creating and distributing hash values to the reflected elements in a business process model created in Go.
+In order to be able to use it in conjunction with gobpmnReflection, this module must be initialised before import.
+
+```bash
+go get github.com/deemount/gobpmnHash@latest
+```
+
 ## gobpmnReflection
 
 gobpmnReflection is a tool for assigning hashes to an element. This module is an experiment and is dependent on some rule sets that have not yet been documented in detail. In order to be able to use it in conjunction with gobpmnModels, this module must be initialised before import.
