@@ -6,7 +6,7 @@ gobpmn has been split into different modules to restructure the design. The enti
 
 ## gobpmnByExample
 
-gobpmnByExample, on the other hand, is intended to represent individual building blocks of the overall structure. This repository has already been created. However, examples are still under construction.
+gobpmnByExample, on the other hand, is intended to represent individual building blocks of the overall structure. This repository has already been created and a first example is released.
 
 [Go to Examples](https://github.com/deemount/gobpmnByExample)
 
