@@ -10,7 +10,9 @@ I use Camunda Modeller v5.2.0 as a template for the modelling and take the eleme
 
 gobpmn is a project for Business Process Model Notation (BPMN) and written in Go. What was a small attempt in the beginning has now grown so much that I decided to distribute this project in several repositories for a better overview and handling. gobpmn does not claim to be complete, but I am motivated enough to try to achieve this goal anyway.
 
-gobpmn is also a library for elements and attributes from the OMG specification for BPMN and is orientated towards this, as well as the Camunda Modeller in version 7.
+gobpmn is an approach or an attempt to map valid business process models with **"go code"** instead of **"low code"**. And for the inclined user or developer in a readable and applicable format that is intended to open the door to manipulation through extended conditions. The fact that a process model can now be mapped in Go Code means that it is now also possible to remain in the same language area.
+
+gobpmn is a library for elements and attributes from the OMG specification for BPMN and is orientated towards this, as well as the Camunda Modeller in version 7.
 
 gobpmn is also an experimental laboratory for testing new techniques in Go and can be seen as a Sandbox. By distributing the modules to repositories, we now have a completely new environment for testing certain features. This also allows me to deepen my own expertise in Go.
 
