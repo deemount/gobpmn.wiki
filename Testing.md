@@ -12,4 +12,9 @@ gobpmnByExample, on the other hand, is intended to represent individual building
 
 ## Other Tests
 
-There are currently no further test options, such as integration, table-driven or unit tests, in the respective repositories
+Not all modules have full test coverage or unit, integration, table-driven or benchmark tests. These are now being installed bit by bit. 
+
+The following modules have already implemented some unit or benchmark tests:
+
+* gobpmnBuilder
+* gobpmnHash
