@@ -39,9 +39,15 @@ gobpmnDiagram is a module that organises the shapes and edges for the process el
 
 [Go to  the wiki of gobpmnDiagram](https://github.com/deemount/gobpmnDiagram/wiki)
 
+## gobpmnReader
+
+gobpmnReader is a tool for reading business process models in various formats, such as XML and JSON.
+
+[Go to  the wiki of gobpmnReader](https://github.com/deemount/gobpmnReader/wiki)
+
 ## gobpmnBuilder
 
-gobpmnBuilder is a tool for creating business process models. In its original version, this module was the gobpmnReflection module. This module is still under construction
+gobpmnBuilder is a tool for creating business process models in various formats, such as XML or JSON. It is the last of all modules in the gobpmn network that can be called.
 
 [Go to  the wiki of gobpmnBuilder](https://github.com/deemount/gobpmnBuilder/wiki)
 
