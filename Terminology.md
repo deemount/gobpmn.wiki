@@ -1,0 +1,4 @@
+## About processes in BPMN format
+
+* A process in BPMN that does not involve collaboration is referred to as a "business process-internal activity". In BPMN terminology, such a process is also referred to as a "private process". This means that the process takes place within an organization or part of an organization and does not require interaction with external parties.
+* A process in BPMN that is associated with a collaboration and participants is referred to as a "public process". In a public process, different parties or organizations interact with each other to achieve a common goal. This is in contrast to a private process, which takes place exclusively within an organization.
