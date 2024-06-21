@@ -1,6 +1,6 @@
 ## About
 
-About three years ago I started to deal with BPMN professionally. At some point, I started to build a simple library in order to set up a process myself according to the OMG specification. Over time, this library grew and I used it for other experiments with the Go language. 
+About three years ago, in 2021, I started to deal with BPMN professionally. At some point, I started to build a simple library in order to set up a process myself according to the OMG specification. Over time, this library grew and I used it for other experiments with the Go language. 
 
 This library is still incomplete, but I wanted to maintain it further. So I started to divide my test lab into many small repositories. This gives me a better overview and teaches me how different modules behave with each other when they are combined.
 
