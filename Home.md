@@ -14,7 +14,7 @@ gobpmn is a library for elements and attributes from the OMG specification for B
 
 gobpmn is an approach or an attempt to map valid business process models with **"go code"** instead of **"low code"**. And for the inclined user or developer in a readable and applicable format that is intended to open the door to manipulation through extended conditions. The fact that a process model can now be mapped in Go Code means that it is now also possible to remain in the same language area.
 
-gobpmn is also an experimental laboratory for testing new techniques in Go and can be seen as a Sandbox. By distributing the modules to repositories, we now have a completely new environment for testing certain features. This also allows me to deepen my own expertise in Go.
+gobpmn is also an experimental laboratory for testing new techniques in Go and can be seen as a Sandbox. By distributing the modules to repositories, I now have a completely new environment for testing certain features. This also allows me to deepen my own expertise in Go.
 
 > gobpmn does not claim to be complete, but I am motivated enough to try to achieve this goal anyway.
 
