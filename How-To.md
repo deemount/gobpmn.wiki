@@ -1,3 +1,24 @@
 As gobpmn is under development and therefore subject to an ongoing process of many changes, this “how to” page will focus on installation and execution. Furthermore, special features in the codebase and the idea behind it will be described step by step.
 
 ## Installation
+
+If you decide to install this repository on your local environment, you will a) not receive a finished product for use and b) possibly be confronted with the fact that this repository in its current state could have a completely different one tomorrow. 
+
+With the installation, you are immersed in my idea of creating process structures on a completely different level with minimal technical effort. This naturally leads to questions that I asked myself during development and which I will also answer here.
+
+You can fork the repository and then clone it on your computer, or clone or download it immediately and execute it at a suitable location. 
+
+I have already described the correct command for executing an example in the README. Just for the sake of completeness, I will briefly mention the command for execution here - after you have installed the repository
+
+```bash
+go run cmd/renting_process/main.go
+```
+or
+
+```bash
+go run cmd/simple_process/main.go
+```
+
+## Setup
+
+In its current state, there is currently nothing to consider after installation. No .yaml or .env has any influence on the application so far.
