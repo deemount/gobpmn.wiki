@@ -22,3 +22,17 @@ go run cmd/simple_process/main.go
 ## Setup
 
 In its current state, there is currently nothing to consider after installation. No .yaml or .env has any influence on the application so far.
+
+## Features
+
+As of March 19, 2025, I am still testing a lot with Saxon and have decided to continue experimenting with the simplest version via homebrew, which can be installed very quickly for my needs and without having to make any further settings.
+
+The prerequisite for a successful installation of Saxon is the existing package manager Homebrew
+
+[Homebrew](https://brew.sh/)
+
+```bash
+brew install saxon
+```
+
+After the installation (if not already present), simply enter this command in your terminal and run it.
