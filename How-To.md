@@ -31,8 +31,8 @@ The prerequisite for a successful installation of Saxon is the existing package 
 
 [Homebrew](https://brew.sh/)
 
+After the installation (if not already present), simply enter this command in your terminal and run it.
+
 ```bash
 brew install saxon
 ```
-
-After the installation (if not already present), simply enter this command in your terminal and run it.
