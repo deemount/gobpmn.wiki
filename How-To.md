@@ -36,3 +36,12 @@ After the installation (if not already present), simply enter this command in yo
 ```bash
 brew install saxon
 ```
+
+After installing the XSL Transformer, you can execute the following command via the command line:
+
+```bash
+go run cmd/saxon/main.go
+```
+
+This example is about transforming a BPMN file into an XML Metadata Interchange Format, which works quite well. I don't yet know what I will ultimately do with it. The challenge in the implementation was clearly to adapt the BPMN20-ToXMI.xslt file to be executable according to Saxon's current processor so that a successful transformation can be carried out. I succeeded in doing this. Both .xslt files (the old and new versions are marked accordingly) are located in the /assets/xslt subdirectory.
+
