@@ -1,3 +1,5 @@
+# Principle of the ReflectValue in the gobpmn application
+
 I reflect on a structure and give it a new meaning.
 
 1. the name of a struct for a process model can be multi-layered in its meaning, i.e. by the choice of words, by the arrangement of the words and by the difference between upper and lower case.
