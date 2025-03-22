@@ -1,4 +1,4 @@
-# Principle of the ReflectValue in the gobpmn application
+# Principle of the ReflectValue
 
 I reflect on a structure and give it a new meaning.
 
