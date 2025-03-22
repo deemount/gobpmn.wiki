@@ -39,3 +39,5 @@ func main() {
 
 ```
 
+The field Instance in the ReflectValue structure is a copy of the original model. 
+
